@@ -1,0 +1,38 @@
+### 14. Add Training (POST method)
+
+POST localhost:8080/api/v1/training
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJyb2xlcyI6WyJST0xFX1RSQUlORVIiLCJST0xFX0FETUlOIl0sInN1YiI6IkFsaV9BRE1JTi5BbGl5ZXZfdHJhaW5lciIsImlhdCI6MTc3Njc3MjYyNCwiZXhwIjoxNzc3MDMxODI0fQ.iuMUZDSX2BC1THCPwhLPnNhvOVkNDjDZwGVWsJo5Ot_ty2l-NLdwys04-Z3reChx
+Content-Type: application/json
+
+{
+  "trainerUsername": "Ali_ADMIN.Aliyev_trainer",
+  "traineeUsername": "Trainee1.Miller",
+  "trainingDate": "2026-04-21",
+  "trainingDuration": 60,
+  "trainingTypeId": 2
+}
+
+### 12. Get Trainee Trainings List (GET method)
+
+POST localhost:8080/api/v1/training/trainee
+Content-Type: application/json
+
+{
+  "traineeUsername": "Ann.Miller",
+  "trainerName": "Ali.Aliyev_trainer"
+}
+
+### 13. Get Trainer Trainings List (GET method)
+
+POST localhost:8080/api/v1/training/trainer
+Content-Type: application/json
+
+{
+  "trainerUsername": "Ali.Aliyev_trainer"
+}
+
+#### Delete Training (DELETE method)
+DELETE localhost:8080/api/v1/training/2
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJyb2xlcyI6WyJST0xFX1RSQUlORVIiLCJST0xFX0FETUlOIl0sInN1YiI6IkFsaV9BRE1JTi5BbGl5ZXZfdHJhaW5lciIsImlhdCI6MTc3Njc3MjYyNCwiZXhwIjoxNzc3MDMxODI0fQ.iuMUZDSX2BC1THCPwhLPnNhvOVkNDjDZwGVWsJo5Ot_ty2l-NLdwys04-Z3reChx
+
+

@@ -1,0 +1,19 @@
+####    //    3. Login (GET method)
+
+POST localhost:8080/api/v1/auth/login
+Content-Type: application/json
+
+{
+    "username": "Ali_ADMIN.Aliyev_trainer",
+    "password": "Toshiba_1990$"
+ }
+
+#####    4. Change Login (PUT method)
+POST localhost:8080/api/v1/auth/change-password
+Content-Type: application/json
+
+{
+  "username": "Ali_ADMIN.Aliyev_trainer",
+  "oldPassword": "zZyi4X06HU",
+  "newPassword": "Toshiba_1990$"
+}
